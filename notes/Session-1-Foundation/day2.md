@@ -1441,7 +1441,7 @@ Since students already know C and C++, we can briefly compare them.
 | Operator | Name |
 |---|---|
 | `&` | Bitwise AND |
-| `|` | Bitwise OR |
+| `| | Bitwise OR |
 | `^` | Bitwise XOR |
 | `~` | Bitwise NOT |
 | `<<` | Left shift |
