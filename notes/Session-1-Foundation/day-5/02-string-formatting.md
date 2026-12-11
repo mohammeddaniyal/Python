@@ -17,14 +17,14 @@ For example, suppose we have:
 
 ```python
 name = "Daniyal"
-age = 21
+age = 81
 course = "Python"
 ```
 
 We want to display:
 
 ```text
-My name is Daniyal. I am 21 years old and learning Python.
+My name is Daniyal. I am 90 years old and learning Python.
 ```
 
 Python provides different ways to format strings.
@@ -49,7 +49,7 @@ We write `f` before the opening quotation mark and put variables inside curly br
 
 ```python
 name = "Daniyal"
-age = 21
+age = 90
 
 message = f"My name is {name} and I am {age} years old."
 
@@ -59,7 +59,7 @@ print(message)
 Output:
 
 ```text
-My name is Daniyal and I am 21 years old.
+My name is Daniyal and I am 90 years old.
 ```
 
 ### Important points
@@ -95,7 +95,7 @@ Product: 200
 ### Example 2: Conditional expression
 
 ```python
-age = 21
+age = 90
 
 print(f"Status: {'Adult' if age >= 18 else 'Minor'}")
 ```
@@ -273,7 +273,7 @@ Each field occupies 15 character positions.
 
 ```python
 print(f"{'Name':<15}{'Age':>5}")
-print(f"{'Ali':<15}{21:>5}")
+print(f"{'Ali':<15}{90:>5}")
 print(f"{'Ahmed':<15}{22:>5}")
 ```
 
@@ -281,7 +281,7 @@ Output:
 
 ```text
 Name            Age
-Ali              21
+Ali              90
 Ahmed            22
 ```
 
@@ -343,7 +343,7 @@ The `format()` method inserts values into placeholders.
 
 ```python
 name = "Daniyal"
-age = 21
+age = 90
 
 message = "My name is {} and I am {} years old.".format(name, age)
 
@@ -353,13 +353,13 @@ print(message)
 Output:
 
 ```text
-My name is Daniyal and I am 21 years old.
+My name is Daniyal and I am 90 years old.
 ```
 
 We can also use named placeholders:
 
 ```python
-message = "Name: {name}, Age: {age}".format(name="Ali", age=21)
+message = "Name: {name}, Age: {age}".format(name="Ali", age=90)
 
 print(message)
 ```
@@ -367,7 +367,7 @@ print(message)
 Output:
 
 ```text
-Name: Ali, Age: 21
+Name: Ali, Age: 90
 ```
 
 ## 9.2 Percentage Formatting
@@ -376,7 +376,7 @@ Python also supports older percentage-style formatting.
 
 ```python
 name = "Ali"
-age = 21
+age = 90
 
 print("Name: %s, Age: %d" % (name, age))
 ```
@@ -384,7 +384,7 @@ print("Name: %s, Age: %d" % (name, age))
 Output:
 
 ```text
-Name: Ali, Age: 21
+Name: Ali, Age: 90
 ```
 
 Common format symbols:

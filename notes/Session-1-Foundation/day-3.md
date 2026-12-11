@@ -44,7 +44,7 @@ A condition is an expression that is evaluated to determine whether something is
 Example:
 
 ```python
-age = 21
+age = 90
 
 print(age >= 18)
 ```
@@ -100,7 +100,7 @@ Important syntax rules:
 ### Example 1: Age verification
 
 ```python
-age = 21
+age = 90
 
 if age >= 18:
     print("You are eligible to vote")
@@ -987,7 +987,7 @@ Since you already know C, C++ and JavaScript, let's compare their syntax.
 **C++:**
 
 ```cpp
-int age = 21;
+int age = 90;
 
 if (age >= 18) {
     cout << "Adult";
@@ -1000,7 +1000,7 @@ else {
 **JavaScript:**
 
 ```javascript
-let age = 21;
+let age = 90;
 
 if (age >= 18) {
     console.log("Adult");
@@ -1013,7 +1013,7 @@ else {
 **Python:**
 
 ```python
-age = 21
+age = 90
 
 if age >= 18:
     print("Adult")
@@ -1233,7 +1233,7 @@ This program combines:
 Incorrect:
 
 ```python
-age = 21
+age = 90
 
 if age >= 18:
 print("Adult")
@@ -1242,7 +1242,7 @@ print("Adult")
 Correct:
 
 ```python
-age = 21
+age = 90
 
 if age >= 18:
     print("Adult")

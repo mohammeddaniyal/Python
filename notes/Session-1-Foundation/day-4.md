@@ -764,7 +764,7 @@ Output:
 ```python
 student = {
     "name": "Ali",
-    "age": 21,
+    "age": 90,
     "course": "Python"
 }
 
@@ -787,7 +787,7 @@ To access both keys and values, use `items()`:
 ```python
 student = {
     "name": "Ali",
-    "age": 21,
+    "age": 90,
     "course": "Python"
 }
 
@@ -799,7 +799,7 @@ Output:
 
 ```text
 name : Ali
-age : 21
+age : 90
 course : Python
 ```
 

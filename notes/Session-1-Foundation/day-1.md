@@ -33,7 +33,7 @@ Consider the following example:
 #include <stdio.h>
 
 int main() {
-    int age = 21;
+    int age = 90;
     printf("%d", age);
     return 0;
 }
@@ -41,13 +41,13 @@ int main() {
 
 **JavaScript:**
 ```javascript
-let age = 21;
+let age = 90;
 console.log(age);
 ```
 
 **Python:**
 ```python
-age = 21
+age = 90
 print(age)
 ```
 
@@ -165,7 +165,7 @@ Although you already understand programming syntax, Python has some important di
 In C and C++, statements generally end with a semicolon.
 
 ```c
-int age = 21;
+int age = 90;
 printf("%d", age);
 ```
 
@@ -174,7 +174,7 @@ In JavaScript, semicolons are commonly used but can often be omitted.
 In Python, semicolons are generally unnecessary.
 
 ```python
-age = 21
+age = 90
 print(age)
 ```
 
@@ -195,7 +195,7 @@ if (age >= 18) {
 Python uses indentation to define blocks.
 
 ```python
-age = 21
+age = 90
 
 if age >= 18:
     print("Adult")
@@ -211,7 +211,7 @@ Incorrect indentation can produce an `IndentationError`.
 Example:
 
 ```python
-age = 21
+age = 90
 
 if age >= 18:
 print("Adult")
@@ -260,7 +260,7 @@ For longer comments, use multiple `#` lines:
 # and displays it.
 
 name = "Ali"
-age = 21
+age = 90
 ```
 
 ---
@@ -291,7 +291,7 @@ Python allows us to pass multiple values to `print()`.
 
 ```python
 name = "Daniyal"
-age = 21
+age = 90
 
 print(name, age)
 ```
@@ -299,7 +299,7 @@ print(name, age)
 Output:
 
 ```text
-Daniyal 21
+Daniyal 90
 ```
 
 By default, Python separates multiple values with a space.
@@ -403,19 +403,19 @@ In Python, we do not need to declare a variable's data type explicitly.
 
 **C:**
 ```c
-int age = 21;
+int age = 90;
 float percentage = 85.5;
 ```
 
 **JavaScript:**
 ```javascript
-let age = 21;
+let age = 90;
 let percentage = 85.5;
 ```
 
 **Python:**
 ```python
-age = 21
+age = 90
 percentage = 85.5
 ```
 
@@ -425,7 +425,7 @@ Python determines the type of the object assigned to the variable.
 
 ```python
 name = "Daniyal"
-age = 21
+age = 90
 height = 6.0
 is_student = True
 ```
@@ -443,7 +443,7 @@ Output:
 
 ```text
 Daniyal
-21
+90
 6.0
 True
 ```
@@ -486,7 +486,7 @@ This is different from statically typed languages such as C and C++, where a dec
 Python allows us to assign values to multiple variables in one statement.
 
 ```python
-name, age, city = "Ali", 21, "Ujjain"
+name, age, city = "Ali", 90, "Ujjain"
 
 print(name)
 print(age)
@@ -509,7 +509,7 @@ Python variable names must follow certain rules.
 
 ```python
 name = "Ali"
-student_age = 21
+student_age = 90
 total_marks = 450
 age2 = 20
 _private = 100
@@ -518,7 +518,7 @@ _private = 100
 **Invalid variable names:**
 
 ```python
-2age = 21
+2age = 90
 student-age = "Ali"
 first name = "Ali"
 class = 10
@@ -560,7 +560,7 @@ An integer represents a whole number without a decimal component.
 Examples:
 
 ```python
-age = 21
+age = 90
 quantity = 100
 temperature = -5
 ```
@@ -766,7 +766,7 @@ Python provides two useful tools for checking types.
 The `type()` function returns the type of an object.
 
 ```python
-age = 21
+age = 90
 price = 99.5
 name = "Ali"
 is_active = True
@@ -793,7 +793,7 @@ The `isinstance()` function checks whether an object belongs to a particular typ
 It returns either `True` or `False`.
 
 ```python
-age = 21
+age = 90
 
 print(isinstance(age, int))
 print(isinstance(age, str))
@@ -892,7 +892,7 @@ Output:
 Converts a value into its string representation.
 
 ```python
-age = 21
+age = 90
 
 message = "My age is " + str(age)
 
@@ -902,7 +902,7 @@ print(message)
 Output:
 
 ```text
-My age is 21
+My age is 90
 ```
 
 Without `str()`, Python does not allow direct concatenation of a string and an integer.
@@ -960,7 +960,7 @@ Let's combine what we have learned.
 # Student information program
 
 student_name = "Daniyal"
-student_age = 21
+student_age = 90
 student_percentage = 85.5
 is_enrolled = True
 student_result = None
@@ -990,7 +990,7 @@ print(type(student_result))
 STUDENT INFORMATION
 -------------------
 Name: Daniyal
-Age: 21
+Age: 90
 Percentage: 85.5
 Enrolled: True
 Result: None
@@ -1021,7 +1021,7 @@ DATA TYPES
 | Lowercase None | `none` | `None` |
 | Missing indentation | No indentation inside blocks | Indent block statements |
 | Invalid variable name | `2name = "Ali"` | `name2 = "Ali"` |
-| Mixing strings and integers | `"Age: " + 21` | `"Age: " + str(21)` |
+| Mixing strings and integers | `"Age: " + 90` | `"Age: " + str(90)` |
 | Using a reserved keyword | `class = 10` | `class_name = 10` |
 | Wrong variable case | `Name` instead of `name` | Use consistent spelling |
 

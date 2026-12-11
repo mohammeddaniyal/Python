@@ -19,7 +19,7 @@ Consider this program:
 
 ```python
 name = "Daniyal"
-age = 21
+age = 90
 
 print("Name:", name)
 print("Age:", age)
@@ -152,13 +152,13 @@ print(type(age))
 Suppose the user enters:
 
 ```text
-21
+90
 ```
 
 Output:
 
 ```text
-21
+90
 <class 'str'>
 ```
 
@@ -243,13 +243,13 @@ print(type(age))
 Input:
 
 ```text
-21
+90
 ```
 
 Output:
 
 ```text
-21
+90
 <class 'int'>
 ```
 
@@ -350,7 +350,7 @@ Average: 15.0
 Use `str()`.
 
 ```python
-age = 21
+age = 90
 
 message = "My age is " + str(age)
 
@@ -360,7 +360,7 @@ print(message)
 Output:
 
 ```text
-My age is 21
+My age is 90
 ```
 
 Why do we need `str()`?
@@ -370,7 +370,7 @@ Because Python does not allow direct concatenation between a string and an integ
 Incorrect:
 
 ```python
-age = 21
+age = 90
 
 print("My age is " + age)
 ```
@@ -906,7 +906,7 @@ These two operators are different.
 **Assignment (=)**
 
 ```python
-age = 21
+age = 90
 ```
 
 Assigns a value to a variable.
@@ -914,7 +914,7 @@ Assigns a value to a variable.
 **Equality comparison (==)**
 
 ```python
-print(age == 21)
+print(age == 90)
 ```
 
 Checks whether the values are equal.
@@ -930,7 +930,7 @@ True
 Python allows us to combine comparisons naturally.
 
 ```python
-age = 21
+age = 90
 
 print(18 <= age <= 60)
 ```
@@ -983,7 +983,7 @@ The `and` operator returns `True` when both conditions are true.
 Example:
 
 ```python
-age = 21
+age = 90
 has_id = True
 
 result = age >= 18 and has_id == True
@@ -1121,7 +1121,7 @@ Assignment operators assign values to variables.
 We already know the basic assignment operator:
 
 ```python
-age = 21
+age = 90
 ```
 
 Python also supports compound assignment operators.
@@ -1269,7 +1269,7 @@ When using `in` with a dictionary, Python checks keys by default, not values.
 ```python
 student = {
     "name": "Daniyal",
-    "age": 21,
+    "age": 90,
     "city": "Ujjain"
 }
 
@@ -1651,7 +1651,7 @@ print("Eligible:", eligible)
 Input:
 
 ```text
-Enter your age: 21
+Enter your age: 90
 Do you have an ID? (yes/no): yes
 ```
 
